@@ -1,17 +1,14 @@
 from langchain_openai import ChatOpenAI
 import os
-# from dotenv import load_dotenv
-# load_dotenv()
 
-proprietary_models = ['openai/gpt-5', 'anthropic/claude-sonnet-4', 'google/gemini-2.5-pro' ]
 
-open_source_models = ['deepseek/deepseek-v3.1-terminus', 'moonshotai/kimi-k2-0905']
+proprietary_models = ['openai/gpt-5', 'anthropic/claude-sonnet-4', 'google/gemini-2.5-pro' , 'x-ai/grok-4-fast:free' , 'deepseek/deepseek-v3.2-exp' , 'z-ai/glm-4.5']
+
+open_source_models = ['openai/gpt-4.1' ,  'moonshotai/kimi-k2-0905' , 'qwen/qwen3-235b-a22b']
 
 model_list = proprietary_models + open_source_models
 
-# api_key = os.getenv("OPENROUTER_API_KEY")
 
-import asyncio
 from concurrent.futures import ThreadPoolExecutor
 
 def get_responses_from_models(model_list, prompt, api_key):
@@ -32,10 +29,7 @@ def get_responses_from_models(model_list, prompt, api_key):
                 model=model_name,
                 openai_api_key=api_key,
                 openai_api_base="https://openrouter.ai/api/v1",
-                # headers={
-                #     "HTTP-Referer": "https://github.com/satvik314/educhain-tutorbench",  # Optional: for rankings
-                #     "X-Title": "Educhain TutorBench"  # Optional: show in rankings
-                # }
+
             )
             
             response = model.invoke(prompt)

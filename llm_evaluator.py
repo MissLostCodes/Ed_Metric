@@ -1,15 +1,17 @@
 """
 LLM Evaluator for Model Responses
 Uses Grok-4-Fast as a judge model to evaluate tutoring responses
+
 """
 
 import os
 from dotenv import load_dotenv
 from langchain_openai import ChatOpenAI
 from supabase import create_client, Client
+from prompts import JUGDE_PROMPT
 import json
 import re
-
+from langchain_core.prompts import ChatPromptTemplate
 load_dotenv()
 
 class LLMEvaluator:
@@ -27,24 +29,69 @@ class LLMEvaluator:
         self.judge_model = ChatOpenAI(
             model="x-ai/grok-4-fast:free",
             openai_api_key=self.api_key,
-            openai_api_base="https://openrouter.ai/api/v1",
-            headers={
-                "HTTP-Referer": "https://github.com/satvik314/educhain-tutorbench",
-                "X-Title": "Educhain TutorBench Evaluator"
-            }
-        )
+            openai_api_base="https://openrouter.ai/api/v1" )
         
         # Load evaluation system prompt
-        self.system_prompt = self._load_evaluation_prompt()
-    
-    def _load_evaluation_prompt(self):
-        """Load the evaluation system prompt from file"""
+        self.system_prompt =JUGDE_PROMPT
+    def store_prompt(self, prompt_text):
+        """Store a new prompt in the database"""
+        data = {
+            "prompt_text": prompt_text
+        }
         try:
-            with open('/Users/satvikp/Desktop/mygit/educhain-tutorbench/prompts/evaluation_prompt.md', 'r') as f:
-                return f.read()
-        except FileNotFoundError:
-            raise FileNotFoundError("evaluation_prompt.md not found. Please ensure the file exists.")
-    
+            result = self.supabase.table("prompts").insert(data).execute()
+            return result.data[0]["id"]
+        except Exception as e:
+            print(f"Error storing prompt: {e}")
+            return None
+
+    def store_model_response(self, response):
+        """ store the response generated for prompt by different models as one string """
+        data = {
+            "prompt_id": response["prompt_id"],
+            "model_name": response["model_name"],
+            "response_content": response.get("response_content"),
+            "response_error": response.get("response_error")
+        }
+        try:
+            result = self.supabase.table("model_responses").insert(data).execute()
+            return result.data[0]["id"]
+        except Exception as e:
+            print(f"Error storing model response: {e}")
+            return None
+
+
+
+
+    def judge_model_invoke(self, prompt):
+        """Invoke the judge model with a prompt and also pass system prompt to judge model"""
+        prompt_template = ChatPromptTemplate([
+            ("system", "{sys_prompt}" ),
+            ("user", "{user_prompt}")
+        ])
+        chain = prompt_template | self.judge_model
+        try:
+            response = chain.invoke({ "sys_prompt": self.system_prompt , "user_prompt": prompt})
+            return response.content
+        except Exception as e:
+            print(f"Error invoking judge model: {e}")
+            return None
+
+
+    def store_judge_model_response(self,  response_text):
+        """Store judge model response in the database"""
+        data = {
+            "judge_response_text": response_text,
+            "model_name": "x-ai/grok-4-fast:free"
+        }
+        try:
+            result = self.supabase.table("judge_model_responses").insert(data).execute()
+            return result.data[0]["id"]
+        except Exception as e:
+            print(f"Error storing judge model response: {e}")
+            return None
+
+
     def get_prompt_responses(self, prompt_id=None, prompt_text=None):
         """Retrieve prompt and responses from database"""
         if prompt_id:
@@ -93,7 +140,7 @@ class LLMEvaluator:
 **AI Model Response ({model_name}):**
 {response_content}
 
-Please evaluate this response using the framework provided. Provide scores for all 5 dimensions and follow the exact output format specified in the system prompt.
+Please evaluate this response using the framework provided. Provide scores for all 10 dimensions and follow the exact output format specified in the system prompt.
 """
         
         try:
@@ -158,7 +205,7 @@ Please evaluate these responses using the comparative evaluation framework. Prov
                 r'Engagement.*?(?:EQ|Intelligence):\s*(\d+)/10',
                 r'Engagement.*?(?:EQ|Intelligence).*?(\d+)\s*/\s*10',
                 r'(?:^|\n)\s*-\s*Engagement.*?(?:EQ|Intelligence):\s*(\d+)/10'
-            ]
+            ],
         }
         
         for dimension, pattern_list in patterns.items():
@@ -200,6 +247,30 @@ Please evaluate these responses using the comparative evaluation framework. Prov
             print(f"Error storing evaluation: {e}")
             return None
     
+    def store_workflow_step(self, data):       #DEPRECATED
+        """Generic method to store any workflow step in the prompt_workflow table"""
+        try:
+            result = self.supabase.table("prompt_workflow").insert(data).execute()
+            return result.data[0]["id"]
+        except Exception as e:
+            print(f"Error storing workflow step: {e}")
+            return None
+
+    def store_full_workflow(self, prompt_id, test_prompt, all_models_response, judge_response):
+        """Store all workflow data in one row in the prompt_workflow table"""
+        data = {
+            "prompt_id": prompt_id,
+            "test_prompt": test_prompt,
+            "all_models_response": all_models_response,
+            "judge_response": judge_response
+        }
+        try:
+            result = self.supabase.table("prompt_workflow").insert(data).execute()
+            return result.data[0]["id"]
+        except Exception as e:
+            print(f"Error storing workflow: {e}")
+            return None
+
     def run_evaluation(self, prompt_id=None, prompt_text=None, comparative=True):
         """Main evaluation function"""
         print("🔍 Starting LLM Evaluation...")
@@ -255,63 +326,3 @@ Please evaluate these responses using the comparative evaluation framework. Prov
         
         print("🎉 Evaluation completed!")
         return results
-
-
-def main():
-    """Command line interface for the evaluator"""
-    import argparse
-    
-    parser = argparse.ArgumentParser(description="Evaluate model responses using LLM judge")
-    parser.add_argument("--prompt-id", type=str, help="UUID of the prompt to evaluate")
-    parser.add_argument("--prompt-text", type=str, help="Text of the prompt to evaluate (uses most recent)")
-    parser.add_argument("--no-comparative", action="store_true", help="Skip comparative evaluation")
-    parser.add_argument("--debug", action="store_true", help="Show full evaluation text for debugging")
-    
-    args = parser.parse_args()
-    
-    if not args.prompt_id and not args.prompt_text:
-        print("❌ Please provide either --prompt-id or --prompt-text")
-        return
-    
-    try:
-        evaluator = LLMEvaluator()
-        results = evaluator.run_evaluation(
-            prompt_id=args.prompt_id,
-            prompt_text=args.prompt_text,
-            comparative=not args.no_comparative
-        )
-        
-        print("\n" + "="*50)
-        print("📋 EVALUATION SUMMARY")
-        print("="*50)
-        
-        for model_name, result in results.items():
-            if model_name == 'comparative':
-                continue
-            print(f"\n🤖 {model_name}")
-            if result['scores']:
-                print(f"   Overall Score: {result['scores'].get('overall', 'N/A')}/10")
-                print(f"   Confusion Recognition: {result['scores'].get('confusion_recognition', 'N/A')}/10")
-                print(f"   Adaptive Response: {result['scores'].get('adaptive_response', 'N/A')}/10")
-                print(f"   Learning Facilitation: {result['scores'].get('learning_facilitation', 'N/A')}/10")
-                print(f"   Strategic Decision: {result['scores'].get('strategic_decision', 'N/A')}/10")
-                print(f"   Engagement & EQ: {result['scores'].get('engagement_eq', 'N/A')}/10")
-            else:
-                print("   ⚠️ Could not parse scores")
-                
-            if args.debug:
-                print(f"\n📄 Full Evaluation Text for {model_name}:")
-                print("-" * 60)
-                print(result['evaluation'])
-                print("-" * 60)
-        
-        if 'comparative' in results:
-            print(f"\n🏆 Comparative Analysis Available")
-            print("   Check the database for full comparative evaluation")
-        
-    except Exception as e:
-        print(f"❌ Error: {e}")
-
-
-if __name__ == "__main__":
-    main()

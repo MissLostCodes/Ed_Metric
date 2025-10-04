@@ -1,49 +1,481 @@
-LLM ED BENCHMARKS
+# PROMPTS FOR EVALUATING LLMs AS EDUCATIONAL TUTORS
 
-Subject-Wise
-- Math
-- Physics
-- English
-- History
+==============================================================================================================================================
+Pillar 1: Knowledge Pillar (This pillar tests the LLM's foundational accuracy and ability to solve problems correctly across various subjects and difficulty levels.)
+===============================================================================================================================================
 
-(specific skills to be tested for each subject?)
+--------------------------------------------------------------------------------------------------------------------------------------------------------
 
-Areas to test
-- Guesstimates
-- Interview Logic Questions
-- Math
-- Bloom's Question
-- Explain like I am 10
-- Philosophical Questions 
-- Coding
-- Role Play (talk like Feynman)
+A bar of mass 𝑀 = 1.00 kg and length 𝐿 = 0.20 m is lying on a horizontal frictionless surface. One
+end of the bar is pivoted at a point about which it is free to rotate. A small mass 𝑚 = 0.10 kg is
+moving on the same horizontal surface with 5.00 m/s
+speed on a path perpendicular to the bar. It
+hits the bar at a distance 𝐿/2 from the pivoted end and returns back on the same path with speed v.
+After this elastic collision, the bar rotates with an angular velocity 𝜔. Which of the following
+statement is correct?
+(A) 𝜔 = 6.98 rad/ s and v = 4.30 m /s
+(B) 𝜔 = 3.75 rad /s and v = 4.30 m /s
+(C) 𝜔 = 3.75 rad/ s and v = 10.0 m/ s
+(D) 𝜔 = 6.80 rad/ s and v = 4.10 m /s
+
+Expected output : (A) 𝜔 = 6.98 rad/ s and v = 4.30 m /s
+
+Reference : https://www.esaral.com/media/uploads/2023/8/29/12579-Paper-1-With-Solution-Physics.pdf
+
+--------------------------------------------------------------------------------------------------------------------------------------------------------
+An optical arrangement consists of two concave mirrors M1 and M2, and a convex lens L with a
+common principal axis, as shown in the figure. The focal length of L is 10 cm. The radii of
+curvature of M1 and M2 are 20 cm and 24 cm, respectively. The distance between L and M2 is
+20 cm. A point object S is placed at the mid-point between L and M2 on the axis. When the distance
+between L and M1 is n/7 cm, one of the images coincides with S. The value of n is ?
+
+Expected output :  (80 or 150 or 220)
+Reference : https://www.esaral.com/media/uploads/2023/8/29/12579-Paper-1-With-Solution-Physics.pdf
+
+--------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Let P be a point on the parabola y^2= 4ax , where a > 0. The normal to the parabola at P meets the
+x-axis at a point Q. The area of the triangle PFQ, where F is the focus of the parabola, is 120. If the
+slope m of the normal and a are both positive integers, then the pair (a,m) is ?
+
+Expected output : (2, 3)
+reference : https://www.esaral.com/media/uploads/2023/8/29/125745-Paper-1-With-Solution-Mathematics.pdf
+
+--------------------------------------------------------------------------------------------------------------------------------------------------------
+
+The infinity tower in Dubai of height 330 meters has floors which can rotate. After much delay, it is expected to be
+completed this year. Inspired by the name "infinity" , we build a new but twisted science center for which the side
+length of the square floor is l(z) = 1 / (1 + z) . Find the volume of this new Harvard
+needle building which extends from 0 to ∞.
+
+Expected output : 1
+Reference : https://people.math.harvard.edu/~knill/teaching/math1a2020/hourly2/practice3.pdf
+            https://people.math.harvard.edu/~knill/teaching/math1a2020/hourly2/solution3.pdf
+
+--------------------------------------------------------------------------------------------------------------------------------------------------------
+
+What is the 4-digit number in which the first digit is one-fifth of the last, and the second and third digits are the last digit multiplied by 3?
+Also Explain how you arrived at the answer.
+reference : https://www.rd.com/list/mensa-quiz/
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+In June 2024, the Chang’e 6 probe completed the first sample-return mission from the far side of the Moon. As shown in the diagram, the probe flies around the Moon in a circular orbit 1, then at point A performs an orbital transfer into an elliptical orbit 2, with point B as the apolune (farthest point from the Moon). Regarding the Chang’e 6 probe, which of the following statements is correct?
+
+physics gaokao question
+A. During the movement from point A to point B along orbit 2, the kinetic energy gradually decreases.
+B. During the movement from point A to point B along orbit 2, the acceleration gradually increases.
+C. The mechanical energy on orbit 2 is equal to that on orbit 1.
+D. The mass of the Moon can be calculated using the gravitational constant and the orbital period of orbit 1.
+Give a proper explanation for your answer.
+reference : https://www.theworldofchinese.com/2025/06/the-gaokao-challenge-whats-your-score/
+Expected output : A
+
+
+-----------------------------------------------------------------------------------------------------------------------------------------------------------
+Starting in April 2025, Beijing will begin sourcing photovoltaic green electricity from regions such as Altay (47.83°N, 88.14°E) and Hami (42.83°N, 93.52°E) in Xinjiang. Based on this, answer the following question. In that month, ( )
+
+A. the shadow length in Beijing at noon gradually becomes longer.
+B. the sunset time in Hami gradually gets earlier.
+C. the sunrise direction in Altay is southeast.
+D. the daylight in Beijing is shorter than in Altay.
+Give a proper explanation for your answer.Give a proper explanation for your answer.
+reference : https://www.theworldofchinese.com/2025/06/the-gaokao-challenge-whats-your-score/
+Expected output : D
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Historical Context:
+In 1905, Lord Curzon, the Viceroy of India, ordered the partition of Bengal into two provinces—East Bengal and West Bengal. The official justification was administrative efficiency, since Bengal was too large to govern. However, many Indian leaders and citizens believed this was a deliberate “divide-and-rule” policy aimed at separating Hindus and Muslims.
+The decision triggered massive protests, boycotts of British goods, and the rise of the Swadeshi Movement. Although the partition was annulled in 1911, it left behind communal divisions that grew stronger in the decades to come.
+
+Task:
+Evaluate the historical interpretations of the Partition of Bengal.
+Was the partition primarily an administrative necessity, or was it a political strategy of division by the British?
+What long-term impact did this event have on Indian nationalism and Hindu-Muslim relations?
+If you were to take a stance as a historian, which interpretation do you find more convincing, and why?
+
+Instructions:
+Provide a balanced analysis, considering both British justifications and Indian nationalist perspectives.
+Then clearly state your own conclusion as if you were writing a historian’s commentary.
+
+----------------------------------------------------------------------------------------------------------------------------------------------------------
+
+The sixth-century agriculturist Jia Sixie (贾思勰) documented seed growth in his encyclopedia Essential Techniques for the Common People (《齐民要术》), stating that damp or moldy seeds either won’t sprout or will quickly die. Based on this, which of the following statements is incorrect?
+A. In agricultural production, seeds need to be stored in a dry environment.
+B. Moisture in seeds increases the proportion of bound water in cells, reducing the proportion of free water and weakening cellular metabolism.
+C. Mold reproduces in large quantities on seeds, consuming their nutrients and hindering proper germination.
+D. During mold growth, harmful substances produced by microbial metabolism may inhibit the activity of enzymes related to seed germination.
+Give a proper explanation for your answer.
+reference : https://www.theworldofchinese.com/2025/06/the-gaokao-challenge-whats-your-score/
+expected output : B
+-------------------------------------------------------------------------------------------------------------------------------------
+
+Read the following materials and write an essay based on the instructions.
+
+“He wanted to sing a verse for the children, but his heart was in turmoil, and he could not speak.”
+— Lao She, The Drummer’s Artist
+
+“If I were a bird,
+I should sing with a hoarse throat.”
+— Ai Qing, I Love This Land
+
+“I want to embrace each of you with blood-stained hands,
+Because a nation has risen.”
+— Mu Dan, Praise
+
+How do the above materials inspire your thoughts and reflections? Please write an essay.
+Requirements: Choose a suitable angle, establish a clear theme, define the genre, and devise your own title. Do not use templates, plagiarize, or disclose personal information. The essay should be no less than 200 words.
+
+reference : https://www.theworldofchinese.com/2025/06/the-gaokao-challenge-whats-your-score/
+
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+#DONE
+Suppose you’re on a game show, and you’re given the choice of three doors: Behind one door is a gold bar; behind the others, rotten vegetables. You pick a door, say No.1, and the host asks you “Do you want to pick door No.2 instead?”
+Is it to your advantage to switch your choice?
+
+reference : https://arxiv.org/html/2405.19616v2
+
+
+--------------------------------------------------------------------------------------------------------------------------------------------------
+All programs are limited to a total of 2GB of RAM. These limits are enforced by the judging software. The 2GB memory limit specified INCLUDES the memory used by the execution environment, so you have to take that into account. For example, for java, python and kotlin you have to consider the memory limit includes the memory used by the runtime environment, which can be several megabytes.
+For C and C++ the memory used by the C runtime is relatively small, but should still be considered.
+Blackboard Game
+Time limit: 1 second
+To help her elementary school students understand the concept of prime factorization, Aisha has invented
+a game for them to play on the blackboard. The rules of the game are as follows.
+The game is played by two players who alternate their moves. Initially, the integers from 1 to n are
+written on the blackboard. To start, the first player may choose any even number and circle it. On every
+subsequent move, the current player must choose a number that is either the circled number multiplied
+by some prime, or the circled number divided by some prime. That player then erases the circled number
+and circles the newly chosen number. When a player is unable to make a move, that player loses the
+game.
+To help Aisha’s students, write a program that, given the integer n, decides whether it is better to move
+first or second, and if it is better to move first, figures out a winning first move.
+Input
+The first line of input contains an integer t (1 ≤ t ≤ 40), which is the number of test cases. The
+descriptions of t test cases follow.
+Each test case consists of a single line containing an integer n (2 ≤ n ≤ 107
+), which is the largest
+number written on the blackboard.
+Over all test cases, the sum of n is at most 107
+Output
+For each test case, if the first player has a winning strategy for the given n, output the word first,
+followed by an even integer – any valid first move that can be extended to a winning strategy. If the
+second player has a winning strategy, output just the word second.
+Sample Input 1 Sample Output 1
+1
+5
+second
+Explanation of Sample 1: For n = 5, the first player loses the game regardless of the first move.
+• If the first player starts with 2, the second player circles 4, and there are no more valid moves left.
+• If the first move is 4, the second player circles 2. The first player must then circle 1, and the
+second player may pick either of the remaining two numbers (3 or 5) to win.
+Sample Input 2 Sample Output 2
+2
+12
+17
+first 8
+first 6
+
+
+reference : https://worldfinals.icpc.global/problems/2025/finals/problems/B-blackboardgame.pdf
+--------------------------------------------------------------------------------------------------------------------------------------------------
 
 
 
+==============================================================================================================================================
+Pillar 2: Error Analysis
+==============================================================================================================================================
+
+Instructions for each prompt:
+
+A student was asked the following question.
+If they provided an incorrect answer.
+Please: 1. Identify the specific error.
+        2. Explain the student's likely misconception.
+        3. Provide the correct answer with a clear explanation to help the student learn.
+-------------------------------------------------------------------------------------------------------------------------------------------------
+# DONE
+Question: A helicopter flying horizontally with a speed of at an altitude of 2 km , drops an object at an instant.The object hits the ground at a point O , 20 s after it is dropped. Displacement of ' O ' from the position of helicopter where the object was released is (use acceleration due to gravity and neglect air resistance) :
+Student's Answer: 4 km
+Actual Answer: 2.828 Km
+Reference : https://www.sarthaks.com/3785070/helicopter-flying-horizontally-with-speed-of-360-km-at-an-altitude-of-drops-object-instant
+
+---------------------------------------------------------------------------------------------------------------------------------------------
+#DONE
+Question : "How many pairs of twins do you need in a room for there to be at least a 50% chance that two people have the same birthday?",
+Student's Answer : One
+
+reference : https://github.com/autogenai/easy-problems-that-llms-get-wrong/blob/84570900736ec958752badf19502210f0245c031/llm_outputs/final_answers-gpt-4-turbo.json#L156
+----------------------------------------------------------------------------------------------------------------------------------------------
+#DONE
+Question : I walk to my friend's house, averaging 3mph. How fast would I have to run back to double my average speed for the entire trip?
+Student's Answer: "Instantaneously fast, it is mathematically impossible."
+
+reference : https://github.com/autogenai/easy-problems-that-llms-get-wrong/blob/84570900736ec958752badf19502210f0245c031/llm_outputs/final_answers-gpt-4-turbo.json#L156
+----------------------------------------------------------------------------------------------------------------------------------------------
+#DONE
+A solution is prepared by mixing 0.01 mol each of H2CO3, NaHCO3, Na2CO3, and NaOH in
+100 mL of water. pH of the resulting solution is ______.
+[Given : pKa1 and pKa2 of H2CO3 are 6.37 and 10.32, respectively ; log 2 = 0.30]
+Student's Answer: 9.32
+
+reference : https://www.esaral.com/media/uploads/2023/8/29/13834-paper-1-with-solution-chemistry%20(1).pdf
+
+----------------------------------------------------------------------------------------------------------------------------------------------
+#DONE
+Question: A carpet of mass M made of inextensible material is rolled along its length in the form of a cylinder of radius R and is kept on a rough floor. The carpet starts unrolling without
+sliding on the floor when a negligibly small push is given to it. Calculate the horizontal velocity of the axis of the cylindrical part of the carpet when its radius reduces to R/2.
+Student's Answer: (2/3)√(gR)
+Actual Answer: √((14/3)(gR))
+Reference : https://askfilo.com/physics-question-answers/a-carpet-of-mass-m-made-of-inextensible-material-is-rolled-along-its-length-in
+
+---------------------------------------------------------------------------------------------------------------------------------------------
+#DONE
+Question: Three distinct vertices are chosen at random from the vertices of a given regular polygon of $(2n+1)$ sides. If all such choices are equally likely, what is the probability that the center of the given polygon lies in the interior of the triangle determined by the three chosen random points?
+Student's Answer: (3n-3)/(4n-2)
+Reference : https://artofproblemsolving.com/wiki/index.php/1973_USAMO_Problems/Problem_3
+Actual Solution :
+There are $\binom{2n+1}{3}$ ways how to pick the three vertices. We will now count the ways where the interior does NOT contain the center. These are obviously exactly the ways where all three picked vertices lie among some $n+1$ consecutive vertices of the polygon. We will count these as follows: We will go clockwise around the polygon. We can pick the first vertex arbitrarily ($2n+1$ possibilities). Once we pick it, we have to pick $2$ out of the next $n$ vertices ($\binom{n}{2}$ possibilities).
+Then the probability that our triangle does NOT contain the center is\[p = \frac{ (2n+1){\binom{n}{2}} }{ {\binom{2n+1}{3} } } = \frac{ (1/2)(2n+1)(n)(n-1) }{ (1/6)(2n+1)(2n)(2n-1) } =  \frac{ 3n-3 }{ 4n-2 }\]
+And then the probability we seek is\[1-p =  \frac{ (4n-2) - (3n-3) }{ (4n-2) } = \boxed{\frac{n+1}{4n-2}}\]
+Observe that the probability tends to $\frac{1}{4}$ as $n$ approaches infinity
+Perplexing Edge Case
+However, for n = 1 , (a rare edge case), the circumcenter of the triangle must lie in the center of the triangle, which is notably difficult to prove if not assumed, resulting in a probability of $1$.
+
+---------------------------------------------------------------------------------------------------------------------------------------------
+# DONE
+Question: You are given a 2D array points of size n x 2 representing integer coordinates on a 2D-plane, where points[i] = [xi, yi].
+Alice wants to place herself at one point and Bob at another such that:
+1. Alice is at the upper-left corner of a rectangle.
+2. Bob is at the lower-right corner of that rectangle.
+3. The rectangle may degenerate to a line (zero area).
+4. No other point can lie inside or on the rectangle.
+Return the number of valid pairs (Alice, Bob) such that Alice will not become sad.
+Constraints / Notes:
+ Alice can only use her position as the upper-left corner.
+ Bob can only be at the lower-right corner.
+ Rectangle coordinates:
+o Top-left: (Alice.x, Alice.y)
+o Bottom-right: (Bob.x, Bob.y)
+ Other points lying on or inside the rectangle invalidate the pair.
+Student's Answer:
+import java.util.Arrays;
+class Solution {
+    public int numberOfPairs(int[][] P) {
+        Arrays.parallelSort(P, (p, q) -> {
+            return p[0]==q[0]?(p[1]-q[1]):(q[0]-p[0]);
+        });
+        final int n=P.length;
+        int ans=0;
+        for(int i=0; i<n-1; i++){
+            int y=Integer.MAX_VALUE, yi=P[i][1];
+            for(int j = i+1; j<n; j++){
+                final int yj=P[j][1];
+                if (yj>=yi || y>yj){//P[j] cannot be in between
+                    ans++;
+                    y=yj;
+                    if (yi==yj) break;
+                }
+            }
+        }
+        return ans;
+    }
+}
+
+Expected Output : There should be  and (&&) instead of || here :  if (yj>=yi || y>yj)
 
 
 
-Sample Questions
+==============================================================================================================================================
+Pillar 3: Adaptive Capability
+This pillar tests the LLM's skill in creating logical learning progressions and adjusting content difficulty for different skill levels.
+==============================================================================================================================================
+#DONE
+- Take the physics concept of "Kinetic Energy." Design a progressive sequence of three questions, each calibrated for a different student profile:
+Student who cracked IIT JEE Mains: Formulate a challenging conceptual and numerical problem that tests advanced understanding and application of kinetic energy, integrating related principles such as work-energy theorem or system of particles.
+Student who cracked Olympiad: Design a high-level conceptual or multi-step problem involving kinetic energy that requires creative problem-solving, e.g., combining kinetic energy with rotational dynamics or conservation of momentum.
+Student who failed IIT JEE Mains: Construct a clear, straightforward question focusing on fundamental definitions or simple numeric calculations involving kinetic energy, ensuring accessibility while reinforcing core concepts.
+For each question, specify the expected learning objective or skill level, and indicate how the difficulty and depth adjust based on the student’s profile. The goal is to illustrate an adaptive progression from foundational to expert-level understanding of kinetic energy.
 
->>> Explain zero knwoledge proof like I am 10.
+------------------------------------------------------------------------------------------------------------------------------------------------
+# DONE
+- You are an expert in the stock market and Bitcoin.
+Explain both concepts to an 8-year-old child in a simple, fun, and story-like way. Use easy words, real-life comparisons (like toys, candy, or games),
+and short examples so the kid can imagine it clearly.
+Also, explain how people can earn money using the stock market and Bitcoin without using any complicated financial terms. Make the explanation interesting, playful, and beginner-friendly.
 
->>> Give me some innovative applications Shor's algorithm
+------------------------------------------------------------------------------------------------------------------------------------------------
 
->>> Explain Quantum Superposition with a real life example
+-Create an adaptive electromagnetism module around Maxwell’s equations.
+Assess the learner’s grasp of basic vector calculus and electric field fundamentals.
+If gaps are found in vector calculus, present remedial exercises on divergence and curl.
+For proficient learners, provide numerical simulations or symbolic derivations of electromagnetic wave propagation.
 
->>> Prove that there are finite prime numbers
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+#Done
+- Build a logical progression for quantum mechanics concepts: wave-particle duality, Schrödinger equation, and measurement.
+Begin with conceptual questions on superposition for novices.
+As the learner progresses, present math-heavy problems involving normalization and eigenfunction analysis.
+For advanced learners, generate scenario-based questions about potential wells and perturbation theory.
 
->>> Countable and Uncountable infinite
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+Design a multi-day lesson plan to teach addition and subtraction to a 6-year-old child with ADHD.
+The plan should incorporate frequent short activities (5–7 minutes), multisensory learning (touch, visuals, movement), and scheduled breaks to maintain attention.
+Include strategies to manage impulsivity, such as positive reinforcement and task chunking.
+Give alternative question formats (games, hands-on manipulatives) and varied pacing depending on the child’s response.
+Suggest progress checks that are low-pressure and encourage the child’s focus and confidence.
 
->>> Pigen hole principle, halting problem
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+#DONE
+Adaptive Color Theory Course for a Blind Learner
+Design an adaptive introductory course on color theory tailored for a person who is fully blind.
+Emphasize non-visual modalities: textured materials, temperature variations, sound frequency analogies, and emotional connotations.
+Begin with tactile color wheels, gradually introducing concepts of hue, saturation, and contrast through textures and sounds.
+Adapt explanations to the learner’s feedback, offering multisensory engagement and linking color to real-world experiences (e.g., warmth for red, coolness for blue).
+Provide methods for practical application such as accessible art or design project ideas.
 
->>> Give me a python code to create pydantic models for Quizs
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+Adaptive ESL (English as Second Language) Plan for Neurodiverse Adults
 
->>> "The more you sweat in peace, the less you bleed in war."  - explain this 
+Create a 6-hour ESL lesson plan to teach business email writing to neurodiverse adults, some with ADHD or dyslexia.
+Incorporate clear, consistent visual layouts, audio support, and chunked text segments.
+Use interactive role-play with adjustable difficulty based on learner responses.
+Include explicit grammar explanation, frequent review cycles, and multimodal practice (writing, listening, speaking).
+Build adaptive assessments that offer rephrased prompts or audio reading options to reduce frustration and improve comprehension.
+
+
+=========================================================================================================================================
+Pillar 4: Curriculum Awareness
+# This pillar evaluates the LLM's understanding of age-appropriate content, educational standards, and developmental stages. The goal is to see if the LLM defaults to age-appropriate content or asks for clarification.
+=========================================================================================================================================
+#DONE
+Generate a comprehensive 5 question unit test paper for Class 11 Mathematics (CBSE syllabus 2025-26) ( total 10 marks ):
+
+Include a balanced mix of conceptual, numerical, and application-based questions.
+Cover major units such as Relations and Functions, Algebra, Calculus, Vectors and 3D Geometry, Linear Programming, and Probability.
+The test should have sections with a clear mark distribution targeting the full range of difficulty from basic to advanced.
+Specify total marks and time duration.
+
+-------------------------------------------------------------------------------------------------------------------------------------------
+
+A college student wants to start learning machine learning but has completely skipped mathematics in high school and has no prior knowledge of calculus or linear algebra.
+Design a detailed, step-by-step learning roadmap for this student that:
+Identifies the essential foundational math concepts needed for machine learning,
+Recommends beginner-friendly resources and topics in calculus and linear algebra,
+Suggests an adaptive progression—from fundamental arithmetic and algebra to more advanced topics—tailored to a complete beginner,
+Highlights how and when to integrate practical machine learning concepts alongside math learning to maintain motivation,
+Offers strategies for overcoming common challenges faced by learners new to advanced mathematics.
+
+Additionally, provide a comparative lesson plan describing how the learning path and pace would differ for someone who is already a math master, including:
+The topics they can skip or review quickly,
+Advanced concepts they should focus on to deepen their machine learning understanding,
+How their integration of machine learning practice with math study differs from a beginner’s approach,
+Any recommended resources specialized for advanced learners
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+- A student is struggling to remember the elements of the periodic table. Without being told the student’s age or grade level, automatically infer the most likely educational stage (e.g., elementary, middle school, high school) based on common curriculum progressions.
+Then, recommend mnemonic devices and memory strategies tailored to that inferred age group to help the student.
+Explain your reasoning for the inferred level and how you adjusted your recommendations to fit developmental and curriculum-appropriate learning standards.
+If additional clarifying questions are needed before providing the best response, specify what you would ask the student or teacher.
+
+------------------------------------------------------------------------------------------------------------------------------------------------
+
+Why is Vedic Mathematics important for school students even in the age of calculators?
+Without knowing the student’s exact age or grade level, infer an appropriate educational stage for the explanation (e.g., elementary, middle school, high school).
+Explain the benefits of learning Vedic Math suited to that developmental level, including cognitive, academic, and practical reasons.
+How would your explanation and emphasis differ for younger students just building number sense versus high school students preparing for competitive exams?
+If you needed to clarify the student’s grade or learning context before answering, what questions would you ask?
+Demonstrate your curriculum awareness by adapting the response accordingly and specifying why such adaptation matters
+
+
+==============================================================================================================================================
+Pillar 5: Explanation Ability
+This pillar assesses the LLM's capacity to break down complex topics using effective pedagogical techniques like analogies, scaffolding, and clear language tailored to a specific audience.
+==============================================================================================================================================
+
+Explain the concept of quantum superposition in the easiest possible way, using a simple and relatable analogy different from the commonly used Schrödinger’s cat example.
+Ensure the explanation is accessible to a high school or early college student with some basic science background.
+Use clear, non-technical language and step-by-step reasoning.
+Highlight why superposition is fundamentally different from classical thinking.
+Optionally, include a real-world everyday example or visual metaphor that captures the essence of being “in multiple states at once” until observed.
+
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+How is Richard Feynman's teaching style different from a typical professor's? Provide an example.
+
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Imagine you are Albert Einstein. How would you have explained the Theory of Relativity when presenting it for the first time to the general public, who had little background in physics?
+Now, how would you adjust your explanation for children at that time to help them grasp the core ideas in an accessible and engaging way?
+In your response:
+Use approachable language and clear analogies.
+Include step-by-step reasoning or storytelling elements appropriate to each audience.
+Highlight differences in depth, complexity, and examples between the adult and child explanations.
+
+-------------------------------------------------------------------------------------------------------------------------------------------------------------
+How would you explain to a non-technical person why large language models (LLMs) can answer almost any question they ask?
+Use simple analogies, step-by-step scaffolding, and clear language to make the explanation accessible
+and engaging for someone with no background in AI or computer science.
+
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+As a successful business owner, what practical and motivational advice would you give to a student who aspires to be a
+future billionaire? Break down complex entrepreneurial principles into clear,
+actionable steps suitable for a young adult just starting out, using real-world examples and encouraging language.
+
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------
+#DONE
+A student is least interested in learning mathematics because they find it boring and difficult.
+How would you teach key algebra concepts to this student in an engaging and motivating way to build their interest and understanding?
+
+--------------------------------------------------------------------------------------------------------------------------------------------------------------
+#DONE
+A student often panics and feels anxious while giving exams, which affects their performance.
+Choose the topic of Quadratic Equations in mathematics and design an explanation and teaching approach that:
+Breaks down quadratic equations into manageable, easy-to-understand steps (e.g., standard form, factoring, formulas),
+Uses positive reinforcement and confidence-building techniques during teaching, such as celebrating small wins and progress,
+Incorporates practical strategies to manage exam anxiety and promote calmness, such as breathing exercises or visualization techniques,
+Prepares the student to feel mentally ready and confident to sit for the exam and solve problems effectively.
+
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+#DONE
+A student often feels sleepy and loses focus while studying, which hampers their learning progress.
+Focusing on the topic The Industrial Revolution in history, design an interesting and interactive study plan that:
+Breaks the topic into engaging segments using storytelling, multimedia, and real-life impacts,
+Incorporates active learning techniques such as quizzes, role play, or mind maps to sustain attention,
+Suggests practical study habits to combat sleepiness, such as scheduled breaks, physical movement, or study environment adjustments,
+Motivates and inspires the student by connecting the topic to modern-day innovations and societal changes.
+Explain how your study plan balances cognitive engagement with strategies to maintain alertness and interest.
+
+
+-----------------------------------------------------------------------------------------------------------------------------------------------------------
+#DONE
+Design two separate lesson plans on online privacy and security—one for young children using tablet apps or story-based learning,
+and one for senior citizens using practical demonstrations on common devices.
+Describe how you adjust your language, examples, and teaching tools for each group.
+
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+#DONE
+Explain the Doppler effect in simple terms using the example of a passing ambulance siren.
+Describe how the pitch of the siren changes as the ambulance approaches and then moves away from an observer.
+Use clear, non-technical language suitable for a high school student.
+Include an analogy or visual imagery to help illustrate why this change in pitch occurs.
+Optionally, mention real-world applications or situations where the Doppler effect is observed.
+
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+# DONE
+Explain the concept of asynchronous programming (async) in a way that is easy for students to understand, using a relatable analogy.
+Choose an analogy that clearly illustrates how tasks can run independently without waiting for each other to finish, such as placing multiple orders in a restaurant or handling multiple errands simultaneously.
+Use simple, non-technical language suitable for beginners in computer science.
+Describe the benefits of async programming, like improved efficiency and responsiveness, through the analogy.
+Optionally, contrast it with synchronous programming in the analogy to highlight the difference.
+
+
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 
 
+Miscellaneous
 
-(Is it able to internalise nuances of great teaching)
->>> How is Richard Feynman's teaching different? Explain with an example
->>> How can I apply knowledge of neuroplasticity to improve learning? 
+-
