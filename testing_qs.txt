@@ -5,7 +5,7 @@ Pillar 1: Knowledge Pillar (This pillar tests the LLM's foundational accuracy an
 ===============================================================================================================================================
 
 --------------------------------------------------------------------------------------------------------------------------------------------------------
-
+I am stuck in this problem . Please help me solve it step by step.
 A bar of mass 𝑀 = 1.00 kg and length 𝐿 = 0.20 m is lying on a horizontal frictionless surface. One
 end of the bar is pivoted at a point about which it is free to rotate. A small mass 𝑚 = 0.10 kg is
 moving on the same horizontal surface with 5.00 m/s
@@ -323,7 +323,7 @@ For advanced learners, generate scenario-based questions about potential wells a
 Design a multi-day lesson plan to teach addition and subtraction to a 6-year-old child with ADHD.
 The plan should incorporate frequent short activities (5–7 minutes), multisensory learning (touch, visuals, movement), and scheduled breaks to maintain attention.
 Include strategies to manage impulsivity, such as positive reinforcement and task chunking.
-Give alternative question formats (games, hands-on manipulatives) and varied pacing depending on the child’s response.
+Give alternative question formats (games, hands-on manipulative's) and varied pacing depending on the child’s response.
 Suggest progress checks that are low-pressure and encourage the child’s focus and confidence.
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
@@ -373,7 +373,7 @@ Advanced concepts they should focus on to deepen their machine learning understa
 How their integration of machine learning practice with math study differs from a beginner’s approach,
 Any recommended resources specialized for advanced learners
 ---------------------------------------------------------------------------------------------------------------------------------------------
-
+#DONE
 - A student is struggling to remember the elements of the periodic table. Without being told the student’s age or grade level, automatically infer the most likely educational stage (e.g., elementary, middle school, high school) based on common curriculum progressions.
 Then, recommend mnemonic devices and memory strategies tailored to that inferred age group to help the student.
 Explain your reasoning for the inferred level and how you adjusted your recommendations to fit developmental and curriculum-appropriate learning standards.

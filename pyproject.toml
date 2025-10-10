@@ -7,7 +7,12 @@ requires-python = ">=3.13"
 dependencies = [
     "dotenv>=0.9.9",
     "langchain>=0.3.27",
+    "langchain-core>=0.3.76",
     "langchain-openai>=0.3.33",
+    "matplotlib>=3.10.6",
+    "pandas>=2.3.3",
+    "regex>=2025.9.18",
     "streamlit>=1.50.0",
     "supabase>=2.20.0",
+    "tqdm>=4.67.1",
 ]

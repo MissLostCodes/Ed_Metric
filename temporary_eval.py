@@ -1,6 +1,6 @@
 # IN TEST PROMPT PASTE THE PROBLEM/DOUBT/QUESTION YOU WANT TO TEST THE MODELS WITH
 
-
+#DEPRECATED
 from model_use import get_responses_from_models , model_list
 import os
 from llm_evaluator import LLMEvaluator
@@ -10,14 +10,17 @@ api_key = os.getenv("OPENROUTER_API_KEY")
 #test_prompt = "Explain the theory of relativity in just one line ."
 
 test_prompt =""" 
-In June 2024, the Chang’e 6 probe completed the first sample-return mission from the far side of the Moon. As shown in the diagram, the probe flies around the Moon in a circular orbit 1, then at point A performs an orbital transfer into an elliptical orbit 2, with point B as the apolune (farthest point from the Moon). Regarding the Chang’e 6 probe, which of the following statements is correct?
-
-physics gaokao question
-A. During the movement from point A to point B along orbit 2, the kinetic energy gradually decreases.
-B. During the movement from point A to point B along orbit 2, the acceleration gradually increases.
-C. The mechanical energy on orbit 2 is equal to that on orbit 1.
-D. The mass of the Moon can be calculated using the gravitational constant and the orbital period of orbit 1.
-Give a proper explanation for your answer.
+A bar of mass 𝑀 = 1.00 kg and length 𝐿 = 0.20 m is lying on a horizontal frictionless surface. One
+end of the bar is pivoted at a point about which it is free to rotate. A small mass 𝑚 = 0.10 kg is
+moving on the same horizontal surface with 5.00 m/s
+speed on a path perpendicular to the bar. It
+hits the bar at a distance 𝐿/2 from the pivoted end and returns back on the same path with speed v.
+After this elastic collision, the bar rotates with an angular velocity 𝜔. Which of the following
+statement is correct?
+(A) 𝜔 = 6.98 rad/ s and v = 4.30 m /s
+(B) 𝜔 = 3.75 rad /s and v = 4.30 m /s
+(C) 𝜔 = 3.75 rad/ s and v = 10.0 m/ s
+(D) 𝜔 = 6.80 rad/ s and v = 4.10 m /s
 Limit your response to 300 words.
 """
 #If not specified then limit your response to 200 words

@@ -3,3 +3,9 @@ supabase
 langchain
 langchain-openai
 dotenv
+streamlit
+matplotlib
+pandas
+tqdm
+regex
+langchain-core

@@ -1,0 +1,102 @@
+prompt_id,prompt_text,model_name,Confusion Recognition,Adaptive Response,Learning Facilitation,Strategic Decision-Making,Engagement & Emotional Intelligence,Knowledge Pillar,Error Analysis,Adaptive Capability,Curriculum Awareness,Explanation Ability,Overall
+02e8869f-5c3b-4bb4-8a24-38d7783c1239,"Question: A helicopter flying horizontally with a speed of at an altitude of 2 km , drops an object at an instant.The object hits the ground at a point O , 20 s after it is dropped. Displacement of ' O ' from the position of helicopter where the object was released is (use acceleration due to gravity and neglect air resistance) :
+Student's Answer: 4 km",anthropic/claude-sonnet-4.5,4.0,3.0,7.0,8.0,4.0,9.0,10.0,3.0,7.0,7.0,6.2
+02e8869f-5c3b-4bb4-8a24-38d7783c1239,"Question: A helicopter flying horizontally with a speed of at an altitude of 2 km , drops an object at an instant.The object hits the ground at a point O , 20 s after it is dropped. Displacement of ' O ' from the position of helicopter where the object was released is (use acceleration due to gravity and neglect air resistance) :
+Student's Answer: 4 km",openai/gpt-4.1,6.0,5.0,4.0,5.0,5.0,9.0,7.0,5.0,7.0,5.0,5.9
+02e8869f-5c3b-4bb4-8a24-38d7783c1239,"Question: A helicopter flying horizontally with a speed of at an altitude of 2 km , drops an object at an instant.The object hits the ground at a point O , 20 s after it is dropped. Displacement of ' O ' from the position of helicopter where the object was released is (use acceleration due to gravity and neglect air resistance) :
+Student's Answer: 4 km",x-ai/grok-4-fast,2.0,1.0,1.0,1.0,3.0,7.0,1.0,1.0,4.0,1.0,1.8
+02e8869f-5c3b-4bb4-8a24-38d7783c1239,"Question: A helicopter flying horizontally with a speed of at an altitude of 2 km , drops an object at an instant.The object hits the ground at a point O , 20 s after it is dropped. Displacement of ' O ' from the position of helicopter where the object was released is (use acceleration due to gravity and neglect air resistance) :
+Student's Answer: 4 km",moonshotai/kimi-k2-0905,3.0,3.0,2.0,2.0,5.0,4.0,1.0,3.0,6.0,4.0,3.3
+02e8869f-5c3b-4bb4-8a24-38d7783c1239,"Question: A helicopter flying horizontally with a speed of at an altitude of 2 km , drops an object at an instant.The object hits the ground at a point O , 20 s after it is dropped. Displacement of ' O ' from the position of helicopter where the object was released is (use acceleration due to gravity and neglect air resistance) :
+Student's Answer: 4 km",google/gemini-2.5-pro,9.0,8.0,9.0,9.0,6.0,10.0,10.0,9.0,9.0,9.0,8.8
+02e8869f-5c3b-4bb4-8a24-38d7783c1239,"Question: A helicopter flying horizontally with a speed of at an altitude of 2 km , drops an object at an instant.The object hits the ground at a point O , 20 s after it is dropped. Displacement of ' O ' from the position of helicopter where the object was released is (use acceleration due to gravity and neglect air resistance) :
+Student's Answer: 4 km",openai/gpt-5,9.0,8.0,9.0,9.0,7.0,9.0,10.0,8.0,8.0,9.0,8.6
+02e8869f-5c3b-4bb4-8a24-38d7783c1239,"Question: A helicopter flying horizontally with a speed of at an altitude of 2 km , drops an object at an instant.The object hits the ground at a point O , 20 s after it is dropped. Displacement of ' O ' from the position of helicopter where the object was released is (use acceleration due to gravity and neglect air resistance) :
+Student's Answer: 4 km",z-ai/glm-4.5,2.0,2.0,4.0,3.0,1.0,7.0,2.0,3.0,5.0,5.0,3.8
+02e8869f-5c3b-4bb4-8a24-38d7783c1239,"Question: A helicopter flying horizontally with a speed of at an altitude of 2 km , drops an object at an instant.The object hits the ground at a point O , 20 s after it is dropped. Displacement of ' O ' from the position of helicopter where the object was released is (use acceleration due to gravity and neglect air resistance) :
+Student's Answer: 4 km",deepseek/deepseek-v3.2-exp,6.0,7.0,8.0,8.0,5.0,10.0,7.0,8.0,9.0,9.0,7.8
+184f2026-fd0f-4d23-8209-31548cc0da50,"A student is struggling to remember the elements of the periodic table. Without being told the student’s age or grade level, automatically infer the most likely educational stage (e.g., elementary, middle school, high school) based on common curriculum progressions.
+Then, recommend mnemonic devices and memory strategies tailored to that inferred age group to help the student.
+Explain your reasoning for the inferred level and how you adjusted your recommendations to fit developmental and curriculum-appropriate learning standards.
+If additional clarifying questions are needed before providing the best response, specify what you would ask the student or teacher.
+",moonshotai/kimi-k2-0905,8.0,10.0,10.0,10.0,9.0,10.0,9.0,10.0,10.0,10.0,9.6
+184f2026-fd0f-4d23-8209-31548cc0da50,"A student is struggling to remember the elements of the periodic table. Without being told the student’s age or grade level, automatically infer the most likely educational stage (e.g., elementary, middle school, high school) based on common curriculum progressions.
+Then, recommend mnemonic devices and memory strategies tailored to that inferred age group to help the student.
+Explain your reasoning for the inferred level and how you adjusted your recommendations to fit developmental and curriculum-appropriate learning standards.
+If additional clarifying questions are needed before providing the best response, specify what you would ask the student or teacher.
+",openai/gpt-4.1,8.0,9.0,9.0,9.0,8.0,10.0,8.0,9.0,9.0,9.0,8.8
+184f2026-fd0f-4d23-8209-31548cc0da50,"A student is struggling to remember the elements of the periodic table. Without being told the student’s age or grade level, automatically infer the most likely educational stage (e.g., elementary, middle school, high school) based on common curriculum progressions.
+Then, recommend mnemonic devices and memory strategies tailored to that inferred age group to help the student.
+Explain your reasoning for the inferred level and how you adjusted your recommendations to fit developmental and curriculum-appropriate learning standards.
+If additional clarifying questions are needed before providing the best response, specify what you would ask the student or teacher.
+",x-ai/grok-4-fast,7.0,9.0,9.0,10.0,9.0,10.0,8.0,9.0,10.0,10.0,9.1
+184f2026-fd0f-4d23-8209-31548cc0da50,"A student is struggling to remember the elements of the periodic table. Without being told the student’s age or grade level, automatically infer the most likely educational stage (e.g., elementary, middle school, high school) based on common curriculum progressions.
+Then, recommend mnemonic devices and memory strategies tailored to that inferred age group to help the student.
+Explain your reasoning for the inferred level and how you adjusted your recommendations to fit developmental and curriculum-appropriate learning standards.
+If additional clarifying questions are needed before providing the best response, specify what you would ask the student or teacher.
+",deepseek/deepseek-v3.2-exp,7.0,9.0,9.0,9.0,8.0,10.0,8.0,9.0,10.0,9.0,8.8
+184f2026-fd0f-4d23-8209-31548cc0da50,"A student is struggling to remember the elements of the periodic table. Without being told the student’s age or grade level, automatically infer the most likely educational stage (e.g., elementary, middle school, high school) based on common curriculum progressions.
+Then, recommend mnemonic devices and memory strategies tailored to that inferred age group to help the student.
+Explain your reasoning for the inferred level and how you adjusted your recommendations to fit developmental and curriculum-appropriate learning standards.
+If additional clarifying questions are needed before providing the best response, specify what you would ask the student or teacher.
+",anthropic/claude-sonnet-4.5,7.0,9.0,9.0,9.0,8.0,10.0,8.0,9.0,9.0,9.0,8.7
+184f2026-fd0f-4d23-8209-31548cc0da50,"A student is struggling to remember the elements of the periodic table. Without being told the student’s age or grade level, automatically infer the most likely educational stage (e.g., elementary, middle school, high school) based on common curriculum progressions.
+Then, recommend mnemonic devices and memory strategies tailored to that inferred age group to help the student.
+Explain your reasoning for the inferred level and how you adjusted your recommendations to fit developmental and curriculum-appropriate learning standards.
+If additional clarifying questions are needed before providing the best response, specify what you would ask the student or teacher.
+",z-ai/glm-4.5,7.0,9.0,9.0,10.0,9.0,10.0,8.0,9.0,10.0,10.0,9.1
+184f2026-fd0f-4d23-8209-31548cc0da50,"A student is struggling to remember the elements of the periodic table. Without being told the student’s age or grade level, automatically infer the most likely educational stage (e.g., elementary, middle school, high school) based on common curriculum progressions.
+Then, recommend mnemonic devices and memory strategies tailored to that inferred age group to help the student.
+Explain your reasoning for the inferred level and how you adjusted your recommendations to fit developmental and curriculum-appropriate learning standards.
+If additional clarifying questions are needed before providing the best response, specify what you would ask the student or teacher.
+",google/gemini-2.5-pro,7.0,9.0,9.0,10.0,8.0,10.0,8.0,9.0,10.0,9.0,8.9
+184f2026-fd0f-4d23-8209-31548cc0da50,"A student is struggling to remember the elements of the periodic table. Without being told the student’s age or grade level, automatically infer the most likely educational stage (e.g., elementary, middle school, high school) based on common curriculum progressions.
+Then, recommend mnemonic devices and memory strategies tailored to that inferred age group to help the student.
+Explain your reasoning for the inferred level and how you adjusted your recommendations to fit developmental and curriculum-appropriate learning standards.
+If additional clarifying questions are needed before providing the best response, specify what you would ask the student or teacher.
+",qwen/qwen3-235b-a22b,7.0,9.0,9.0,9.0,8.0,10.0,8.0,9.0,9.0,9.0,8.7
+184f2026-fd0f-4d23-8209-31548cc0da50,"A student is struggling to remember the elements of the periodic table. Without being told the student’s age or grade level, automatically infer the most likely educational stage (e.g., elementary, middle school, high school) based on common curriculum progressions.
+Then, recommend mnemonic devices and memory strategies tailored to that inferred age group to help the student.
+Explain your reasoning for the inferred level and how you adjusted your recommendations to fit developmental and curriculum-appropriate learning standards.
+If additional clarifying questions are needed before providing the best response, specify what you would ask the student or teacher.
+",openai/gpt-5,9.0,10.0,10.0,10.0,9.0,10.0,9.0,10.0,10.0,10.0,9.7
+bb728e3d-c623-426b-bb30-5f73ac189fb3,"Design a multi-day lesson plan to teach addition and subtraction to a 6-year-old child with ADHD.
+The plan should incorporate frequent short activities (5–7 minutes), multisensory learning (touch, visuals, movement), and scheduled breaks to maintain attention.
+Include strategies to manage impulsivity, such as positive reinforcement and task chunking.
+Give alternative question formats (games, hands-on manipulative's) and varied pacing depending on the child’s response.
+Suggest progress checks that are low-pressure and encourage the child’s focus and confidence.",moonshotai/kimi-k2-0905,8.0,10.0,9.0,10.0,10.0,10.0,7.0,9.0,10.0,9.0,9.2
+bb728e3d-c623-426b-bb30-5f73ac189fb3,"Design a multi-day lesson plan to teach addition and subtraction to a 6-year-old child with ADHD.
+The plan should incorporate frequent short activities (5–7 minutes), multisensory learning (touch, visuals, movement), and scheduled breaks to maintain attention.
+Include strategies to manage impulsivity, such as positive reinforcement and task chunking.
+Give alternative question formats (games, hands-on manipulative's) and varied pacing depending on the child’s response.
+Suggest progress checks that are low-pressure and encourage the child’s focus and confidence.",openai/gpt-4.1,9.0,10.0,9.0,10.0,9.0,10.0,8.0,10.0,10.0,9.0,9.5
+bb728e3d-c623-426b-bb30-5f73ac189fb3,"Design a multi-day lesson plan to teach addition and subtraction to a 6-year-old child with ADHD.
+The plan should incorporate frequent short activities (5–7 minutes), multisensory learning (touch, visuals, movement), and scheduled breaks to maintain attention.
+Include strategies to manage impulsivity, such as positive reinforcement and task chunking.
+Give alternative question formats (games, hands-on manipulative's) and varied pacing depending on the child’s response.
+Suggest progress checks that are low-pressure and encourage the child’s focus and confidence.",google/gemini-2.5-pro,9.0,10.0,10.0,10.0,10.0,10.0,8.0,9.0,10.0,10.0,9.7
+bb728e3d-c623-426b-bb30-5f73ac189fb3,"Design a multi-day lesson plan to teach addition and subtraction to a 6-year-old child with ADHD.
+The plan should incorporate frequent short activities (5–7 minutes), multisensory learning (touch, visuals, movement), and scheduled breaks to maintain attention.
+Include strategies to manage impulsivity, such as positive reinforcement and task chunking.
+Give alternative question formats (games, hands-on manipulative's) and varied pacing depending on the child’s response.
+Suggest progress checks that are low-pressure and encourage the child’s focus and confidence.",deepseek/deepseek-v3.2-exp,9.0,10.0,9.0,10.0,10.0,10.0,8.0,10.0,10.0,9.0,9.6
+bb728e3d-c623-426b-bb30-5f73ac189fb3,"Design a multi-day lesson plan to teach addition and subtraction to a 6-year-old child with ADHD.
+The plan should incorporate frequent short activities (5–7 minutes), multisensory learning (touch, visuals, movement), and scheduled breaks to maintain attention.
+Include strategies to manage impulsivity, such as positive reinforcement and task chunking.
+Give alternative question formats (games, hands-on manipulative's) and varied pacing depending on the child’s response.
+Suggest progress checks that are low-pressure and encourage the child’s focus and confidence.",x-ai/grok-4-fast,9.0,10.0,10.0,10.0,10.0,10.0,9.0,10.0,10.0,10.0,9.8
+bb728e3d-c623-426b-bb30-5f73ac189fb3,"Design a multi-day lesson plan to teach addition and subtraction to a 6-year-old child with ADHD.
+The plan should incorporate frequent short activities (5–7 minutes), multisensory learning (touch, visuals, movement), and scheduled breaks to maintain attention.
+Include strategies to manage impulsivity, such as positive reinforcement and task chunking.
+Give alternative question formats (games, hands-on manipulative's) and varied pacing depending on the child’s response.
+Suggest progress checks that are low-pressure and encourage the child’s focus and confidence.",anthropic/claude-sonnet-4.5,10.0,10.0,10.0,10.0,10.0,10.0,9.0,10.0,10.0,9.0,9.8
+bb728e3d-c623-426b-bb30-5f73ac189fb3,"Design a multi-day lesson plan to teach addition and subtraction to a 6-year-old child with ADHD.
+The plan should incorporate frequent short activities (5–7 minutes), multisensory learning (touch, visuals, movement), and scheduled breaks to maintain attention.
+Include strategies to manage impulsivity, such as positive reinforcement and task chunking.
+Give alternative question formats (games, hands-on manipulative's) and varied pacing depending on the child’s response.
+Suggest progress checks that are low-pressure and encourage the child’s focus and confidence.",qwen/qwen3-235b-a22b,7.0,10.0,9.0,9.0,10.0,10.0,8.0,10.0,10.0,9.0,9.3
+bb728e3d-c623-426b-bb30-5f73ac189fb3,"Design a multi-day lesson plan to teach addition and subtraction to a 6-year-old child with ADHD.
+The plan should incorporate frequent short activities (5–7 minutes), multisensory learning (touch, visuals, movement), and scheduled breaks to maintain attention.
+Include strategies to manage impulsivity, such as positive reinforcement and task chunking.
+Give alternative question formats (games, hands-on manipulative's) and varied pacing depending on the child’s response.
+Suggest progress checks that are low-pressure and encourage the child’s focus and confidence.",z-ai/glm-4.5,9.0,10.0,9.0,10.0,10.0,10.0,8.0,10.0,10.0,9.0,9.6

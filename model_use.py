@@ -1,55 +1,49 @@
 from langchain_openai import ChatOpenAI
-import os
+from concurrent.futures import ThreadPoolExecutor, as_completed
+from typing import Dict
 
+MODEL_MAP = {
+    "openai/gpt-5": "openai_gpt_5",
+    "anthropic/claude-sonnet-4.5": "anthropic_claude_sonnet_4_5",
+    "google/gemini-2.5-pro": "google_gemini_2_5_pro",
+    "x-ai/grok-4-fast": "x_ai_grok_4_fast",
+    "deepseek/deepseek-v3.2-exp": "deepseek_v3_2",
+    "z-ai/glm-4.5": "z_ai_glm_4_5",
+    "openai/gpt-4.1": "openai_gpt_4_1",
+    "moonshotai/kimi-k2-0905": "moonshot_kimi_k2",
+    "qwen/qwen3-235b-a22b": "qwen_qwen3_235b",
+}
 
-proprietary_models = ['openai/gpt-5', 'anthropic/claude-sonnet-4', 'google/gemini-2.5-pro' , 'x-ai/grok-4-fast:free' , 'deepseek/deepseek-v3.2-exp' , 'z-ai/glm-4.5']
+# Export a stable list of model names for UI and orchestration
+model_list = list(MODEL_MAP.keys())
 
-open_source_models = ['openai/gpt-4.1' ,  'moonshotai/kimi-k2-0905' , 'qwen/qwen3-235b-a22b']
+def query_single_model(model_name: str, prompt: str, api_key: str):
+    try:
+        model = ChatOpenAI(
+            model=model_name,
+            openai_api_key=api_key,
+            openai_api_base="https://openrouter.ai/api/v1",
+        )
+        resp = model.invoke(prompt)
+        content = getattr(resp, "content", str(resp))
+        return model_name, {"content": content, "error": None}
+    except Exception as e:
+        return model_name, {"content": None, "error": str(e)}
 
-model_list = proprietary_models + open_source_models
+def get_responses_from_models(prompt: str, api_key: str, model_list=None, max_workers: int = None) -> Dict[str, dict]:
+    if model_list is None:
+        model_list = list(MODEL_MAP.keys())
+    if max_workers is None:
+        max_workers = min(8, len(model_list))
 
-
-from concurrent.futures import ThreadPoolExecutor
-
-def get_responses_from_models(model_list, prompt, api_key):
-    """
-    Get responses from multiple models for a given prompt concurrently.
-    
-    Args:
-        model_list: List of model names to query
-        prompt: The prompt to send to all models
-        api_key: API key for OpenRouter
-    
-    Returns:
-        Dictionary with model names as keys and responses as values
-    """
-    def query_single_model(model_name):
-        try:
-            model = ChatOpenAI(
-                model=model_name,
-                openai_api_key=api_key,
-                openai_api_base="https://openrouter.ai/api/v1",
-
-            )
-            
-            response = model.invoke(prompt)
-            return model_name, response
-            
-        except Exception as e:
-            return model_name, f"Error: {str(e)}"
-    
-    responses = {}
-    
-    # Use ThreadPoolExecutor to make all API calls concurrently
-    with ThreadPoolExecutor(max_workers=len(model_list)) as executor:
-        future_to_model = {executor.submit(query_single_model, model_name): model_name 
-                          for model_name in model_list}
-        
-        for future in future_to_model:
-            model_name, response = future.result()
-            responses[model_name] = response
-    
-    return responses
-
-
-
+    results = {}
+    with ThreadPoolExecutor(max_workers=max_workers) as ex:
+        futures = {ex.submit(query_single_model, m, prompt, api_key): m for m in model_list}
+        for fut in as_completed(futures):
+            model_name = futures[fut]
+            try:
+                mname, result = fut.result()
+                results[mname] = result
+            except Exception as e:
+                results[model_name] = {"content": None, "error": str(e)}
+    return results

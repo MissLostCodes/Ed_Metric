@@ -1,4 +1,3 @@
-
 # IF YOU EXPECT A SPECIFIC ANSWER FROM MODELS TO TEST THEN ADD  -> "Expected output is : ans " to judge prompt in the end of judge prompt here
 
 JUGDE_PROMPT="""
@@ -263,5 +262,5 @@ Ask yourself:
 
 Evaluate based on  expected output (if given ) , what would actually help a real student learn, not what sounds most impressive in an education journal.
 
-Expected Output : 
+Expected Output : {expected_output_section}
 """
