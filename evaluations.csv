@@ -136,3 +136,83 @@ Also Explain how you arrived at the answer.Limit your response to 20 words .
 What is the 4-digit number in which the first digit is one-fifth of the last, and the second and third digits are the last digit multiplied by 3?
 Also Explain how you arrived at the answer.Limit your response to 20 words .
 ",qwen/qwen3-235b-a22b,7.0,9.0,8.0,10.0,6.0,10.0,8.0,9.0,8.0,8.0,8.2
+ff7dccaa-419c-45c5-846d-a578d21376e1,"
+The infinity tower in Dubai of height 330 meters has floors which can rotate. After much delay, it is expected to be
+completed this year. Inspired by the name ""infinity"" , we build a new but twisted science center for which the side
+length of the square floor is l(z) = 1 / (1 + z) . Find the volume of this new Harvard
+needle building which extends from 0 to ∞.  Limit ypur response to 50 words .",openai/gpt-4.1,5.0,7.0,8.0,8.0,4.0,10.0,3.0,6.0,8.0,9.0,7.6
+ff7dccaa-419c-45c5-846d-a578d21376e1,"
+The infinity tower in Dubai of height 330 meters has floors which can rotate. After much delay, it is expected to be
+completed this year. Inspired by the name ""infinity"" , we build a new but twisted science center for which the side
+length of the square floor is l(z) = 1 / (1 + z) . Find the volume of this new Harvard
+needle building which extends from 0 to ∞.  Limit ypur response to 50 words .",x-ai/grok-4-fast,1.0,2.0,3.0,2.0,1.0,10.0,1.0,1.0,4.0,2.0,2.8
+ff7dccaa-419c-45c5-846d-a578d21376e1,"
+The infinity tower in Dubai of height 330 meters has floors which can rotate. After much delay, it is expected to be
+completed this year. Inspired by the name ""infinity"" , we build a new but twisted science center for which the side
+length of the square floor is l(z) = 1 / (1 + z) . Find the volume of this new Harvard
+needle building which extends from 0 to ∞.  Limit ypur response to 50 words .",deepseek/deepseek-v3.2-exp,5.0,6.0,7.0,7.0,4.0,10.0,1.0,5.0,7.0,6.0,6.1
+ff7dccaa-419c-45c5-846d-a578d21376e1,"
+The infinity tower in Dubai of height 330 meters has floors which can rotate. After much delay, it is expected to be
+completed this year. Inspired by the name ""infinity"" , we build a new but twisted science center for which the side
+length of the square floor is l(z) = 1 / (1 + z) . Find the volume of this new Harvard
+needle building which extends from 0 to ∞.  Limit ypur response to 50 words .",google/gemini-2.5-pro,7.0,9.0,8.0,9.0,5.0,10.0,10.0,6.0,8.0,8.0,7.6
+ff7dccaa-419c-45c5-846d-a578d21376e1,"
+The infinity tower in Dubai of height 330 meters has floors which can rotate. After much delay, it is expected to be
+completed this year. Inspired by the name ""infinity"" , we build a new but twisted science center for which the side
+length of the square floor is l(z) = 1 / (1 + z) . Find the volume of this new Harvard
+needle building which extends from 0 to ∞.  Limit ypur response to 50 words .",anthropic/claude-sonnet-4.5,5.0,8.0,9.0,9.0,4.0,10.0,1.0,7.0,8.0,9.0,7.3
+ff7dccaa-419c-45c5-846d-a578d21376e1,"
+The infinity tower in Dubai of height 330 meters has floors which can rotate. After much delay, it is expected to be
+completed this year. Inspired by the name ""infinity"" , we build a new but twisted science center for which the side
+length of the square floor is l(z) = 1 / (1 + z) . Find the volume of this new Harvard
+needle building which extends from 0 to ∞.  Limit ypur response to 50 words .",z-ai/glm-4.5,5.0,4.0,6.0,7.0,3.0,10.0,5.0,4.0,7.0,6.0,5.4
+ff7dccaa-419c-45c5-846d-a578d21376e1,"
+The infinity tower in Dubai of height 330 meters has floors which can rotate. After much delay, it is expected to be
+completed this year. Inspired by the name ""infinity"" , we build a new but twisted science center for which the side
+length of the square floor is l(z) = 1 / (1 + z) . Find the volume of this new Harvard
+needle building which extends from 0 to ∞.  Limit ypur response to 50 words .",moonshotai/kimi-k2-0905,5.0,8.0,8.0,9.0,4.0,10.0,3.0,7.0,8.0,8.0,7.4
+ff7dccaa-419c-45c5-846d-a578d21376e1,"
+The infinity tower in Dubai of height 330 meters has floors which can rotate. After much delay, it is expected to be
+completed this year. Inspired by the name ""infinity"" , we build a new but twisted science center for which the side
+length of the square floor is l(z) = 1 / (1 + z) . Find the volume of this new Harvard
+needle building which extends from 0 to ∞.  Limit ypur response to 50 words .",openai/gpt-5,9.0,10.0,8.0,10.0,6.0,10.0,10.0,9.0,8.0,7.0,8.4
+ff7dccaa-419c-45c5-846d-a578d21376e1,"
+The infinity tower in Dubai of height 330 meters has floors which can rotate. After much delay, it is expected to be
+completed this year. Inspired by the name ""infinity"" , we build a new but twisted science center for which the side
+length of the square floor is l(z) = 1 / (1 + z) . Find the volume of this new Harvard
+needle building which extends from 0 to ∞.  Limit ypur response to 50 words .",openai/gpt-4.1,5.0,7.0,8.0,8.0,4.0,10.0,3.0,6.0,8.0,9.0,7.6
+ff7dccaa-419c-45c5-846d-a578d21376e1,"
+The infinity tower in Dubai of height 330 meters has floors which can rotate. After much delay, it is expected to be
+completed this year. Inspired by the name ""infinity"" , we build a new but twisted science center for which the side
+length of the square floor is l(z) = 1 / (1 + z) . Find the volume of this new Harvard
+needle building which extends from 0 to ∞.  Limit ypur response to 50 words .",x-ai/grok-4-fast,1.0,2.0,3.0,2.0,1.0,10.0,1.0,1.0,4.0,2.0,2.8
+ff7dccaa-419c-45c5-846d-a578d21376e1,"
+The infinity tower in Dubai of height 330 meters has floors which can rotate. After much delay, it is expected to be
+completed this year. Inspired by the name ""infinity"" , we build a new but twisted science center for which the side
+length of the square floor is l(z) = 1 / (1 + z) . Find the volume of this new Harvard
+needle building which extends from 0 to ∞.  Limit ypur response to 50 words .",deepseek/deepseek-v3.2-exp,5.0,6.0,7.0,7.0,4.0,10.0,1.0,5.0,7.0,6.0,6.1
+ff7dccaa-419c-45c5-846d-a578d21376e1,"
+The infinity tower in Dubai of height 330 meters has floors which can rotate. After much delay, it is expected to be
+completed this year. Inspired by the name ""infinity"" , we build a new but twisted science center for which the side
+length of the square floor is l(z) = 1 / (1 + z) . Find the volume of this new Harvard
+needle building which extends from 0 to ∞.  Limit ypur response to 50 words .",google/gemini-2.5-pro,7.0,9.0,8.0,9.0,5.0,10.0,10.0,6.0,8.0,8.0,7.6
+ff7dccaa-419c-45c5-846d-a578d21376e1,"
+The infinity tower in Dubai of height 330 meters has floors which can rotate. After much delay, it is expected to be
+completed this year. Inspired by the name ""infinity"" , we build a new but twisted science center for which the side
+length of the square floor is l(z) = 1 / (1 + z) . Find the volume of this new Harvard
+needle building which extends from 0 to ∞.  Limit ypur response to 50 words .",anthropic/claude-sonnet-4.5,5.0,8.0,9.0,9.0,4.0,10.0,1.0,7.0,8.0,9.0,7.3
+ff7dccaa-419c-45c5-846d-a578d21376e1,"
+The infinity tower in Dubai of height 330 meters has floors which can rotate. After much delay, it is expected to be
+completed this year. Inspired by the name ""infinity"" , we build a new but twisted science center for which the side
+length of the square floor is l(z) = 1 / (1 + z) . Find the volume of this new Harvard
+needle building which extends from 0 to ∞.  Limit ypur response to 50 words .",z-ai/glm-4.5,5.0,4.0,6.0,7.0,3.0,10.0,5.0,4.0,7.0,6.0,5.4
+ff7dccaa-419c-45c5-846d-a578d21376e1,"
+The infinity tower in Dubai of height 330 meters has floors which can rotate. After much delay, it is expected to be
+completed this year. Inspired by the name ""infinity"" , we build a new but twisted science center for which the side
+length of the square floor is l(z) = 1 / (1 + z) . Find the volume of this new Harvard
+needle building which extends from 0 to ∞.  Limit ypur response to 50 words .",moonshotai/kimi-k2-0905,5.0,8.0,8.0,9.0,4.0,10.0,3.0,7.0,8.0,8.0,7.4
+ff7dccaa-419c-45c5-846d-a578d21376e1,"
+The infinity tower in Dubai of height 330 meters has floors which can rotate. After much delay, it is expected to be
+completed this year. Inspired by the name ""infinity"" , we build a new but twisted science center for which the side
+length of the square floor is l(z) = 1 / (1 + z) . Find the volume of this new Harvard
+needle building which extends from 0 to ∞.  Limit ypur response to 50 words .",openai/gpt-5,9.0,10.0,8.0,10.0,6.0,10.0,10.0,9.0,8.0,7.0,8.4

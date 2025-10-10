@@ -4,6 +4,8 @@ from langchain_openai import ChatOpenAI
 from langchain_core.prompts import ChatPromptTemplate
 from utils import get_supabase_client, save_model_responses_row, save_parsed_scores
 from judge_parser import parse_scores
+import concurrent.futures
+
 load_dotenv()
 
 from model_use import MODEL_MAP
@@ -184,74 +186,82 @@ Please evaluate this response using the framework provided. Provide scores for a
             results['models'][model_name] = indiv_result
         return results
 
+
     def judge_all_responses(self, prompt_id: str, prompt_text: str, model_responses: dict, expected_output: str = None):
-        """
-        Evaluate all model responses (comparative and individual), store results, and return parsed outputs.
-        Assumes `prompt_id` already exists (created by caller).
-        If `expected_output` is provided, it will be included in the system prompt so the judge can compare outputs.
-        """
+           valid_responses = []
+           for model_name, out in model_responses.items():
+               content = out.get("content")
+               if content:
+                   valid_responses.append({"model_name": model_name, "response_content": content})
+           results = {}
 
-        valid_responses = []
-        for model_name, out in model_responses.items():
-            content = out.get("content")
-            if content:
-                valid_responses.append({"model_name": model_name, "response_content": content})
-        results = {}
-        # 4. Comparative evaluation (if more than one valid response)
-        if len(valid_responses) > 1:
-            response_text = ""
-            for i, resp in enumerate(valid_responses, 1):
-                response_text += f"\n**Response {chr(64+i)} ({resp['model_name']}):**\n{resp['response_content']}\n"
-            evaluation_prompt = f"""
-{self.system_prompt}
+           # Comparative evaluation (sequential)
+           if len(valid_responses) > 1:
+               response_text = ""
+               for i, resp in enumerate(valid_responses, 1):
+                   response_text += f"\n**Response {chr(64+i)} ({resp['model_name']}):**\n{resp['response_content']}\n"
+               evaluation_prompt = f"""
+       {self.system_prompt}
+       
+       ## Comparative Evaluation Task
+       
+       **Teaching Scenario/Student Question:**
+       {prompt_text}
+       
+       **AI Model Responses:**
+       {response_text}
+       
+       Please evaluate these responses using the comparative evaluation framework. Provide head-to-head scores and determine the winner.
+       """
+               comp_result = self._judge_and_store(
+                   prompt_id=prompt_id,
+                   model_name="comparative",
+                   prompt=evaluation_prompt,
+                   judge_model=self.judge_model,
+                   supabase=self.supabase,
+                   system_prompt=self.system_prompt
+               )
+               results['comparative'] = comp_result['evaluation']
+               results['winner'] = comp_result['winner']
+               results['margin'] = comp_result['margin']
 
-## Comparative Evaluation Task
+           # Individual evaluations (parallelized)
+           results['models'] = {}
+           with concurrent.futures.ThreadPoolExecutor(max_workers=min(8, len(valid_responses))) as executor:
+               future_to_model = {}
+               for resp in valid_responses:
+                   model_name = resp['model_name']
+                   content = resp['response_content']
+                   single_prompt = f"""
+       {self.system_prompt}
+       
+       ## Evaluation Task
+       
+       **Teaching Scenario/Student Question:**
+       {prompt_text}
+       
+       **AI Model Response ({model_name}):**
+       {content}
+       
+       Please evaluate this response using the framework provided. Provide scores for all dimensions and follow the output format.
+       """
+                   future = executor.submit(
+                       self._judge_and_store,
+                       prompt_id,
+                       model_name,
+                       single_prompt,
+                       self.judge_model,
+                       self.supabase,
+                       self.system_prompt
+                   )
+                   future_to_model[future] = model_name
 
-**Teaching Scenario/Student Question:**
-{prompt_text}
+               for future in concurrent.futures.as_completed(future_to_model):
+                   model_name = future_to_model[future]
+                   try:
+                       indiv_result = future.result()
+                       results['models'][model_name] = indiv_result
+                   except Exception as e:
+                       results['models'][model_name] = {"evaluation": str(e), "scores": {}, "winner": None, "margin": None}
 
-**AI Model Responses:**
-{response_text}
-
-Please evaluate these responses using the comparative evaluation framework. Provide head-to-head scores and determine the winner.
-"""
-            comp_result = self._judge_and_store(
-                prompt_id=prompt_id,
-                model_name="comparative",
-                prompt=evaluation_prompt,
-                judge_model=self.judge_model,
-                supabase=self.supabase,
-                system_prompt=self.system_prompt
-            )
-            results['comparative'] = comp_result['evaluation']
-            results['winner'] = comp_result['winner']
-            results['margin'] = comp_result['margin']
-        # 5. Individual evaluations
-        results['models'] = {}
-        for resp in valid_responses:
-            model_name = resp['model_name']
-            content = resp['response_content']
-            single_prompt = f"""
-{self.system_prompt}
-
-## Evaluation Task
-
-**Teaching Scenario/Student Question:**
-{prompt_text}
-
-**AI Model Response ({model_name}):**
-{content}
-
-Please evaluate this response using the framework provided. Provide scores for all dimensions and follow the output format.
-"""
-            indiv_result = self._judge_and_store(
-                prompt_id=prompt_id,
-                model_name=model_name,
-                prompt=single_prompt,
-                judge_model=self.judge_model,
-                supabase=self.supabase,
-                system_prompt=self.system_prompt
-            )
-            results['models'][model_name] = indiv_result
-        return results
-
+           return results
