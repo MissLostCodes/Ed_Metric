@@ -159,7 +159,7 @@ if st.session_state['results']:
         if data.get("scores"):
             append_scores_to_csv(CSV_PATH, st.session_state['prompt_id'], prompt_text, model_name, data.get("scores"))
 
-    Raw model responses
+    #Raw model responses
     st.subheader("All Model Responses (raw)")
     for mname, resp in model_responses.items():
         with st.expander(mname, expanded=False):
