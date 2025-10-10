@@ -159,22 +159,22 @@ if st.session_state['results']:
         if data.get("scores"):
             append_scores_to_csv(CSV_PATH, st.session_state['prompt_id'], prompt_text, model_name, data.get("scores"))
 
-    #Raw model responses
-    st.subheader("All Model Responses (raw)")
-    for mname, resp in model_responses.items():
-        with st.expander(mname, expanded=False):
-            content = resp.get("content") if resp else None
-            error = resp.get("error") if resp else None
-            st.markdown("**Model output (raw):**")
-            st.code(content or "(no content)", language="text")
-            if error:
-                st.error(f"Model error: {error}")
-
-            eval_data = results.get("models", {}).get(mname)
-            if eval_data:
-                st.markdown("**Judge evaluation (raw):**")
-                st.code(eval_data.get("evaluation", ""), language="text")
-                st.markdown("**Parsed scores:**")
-                st.json(eval_data.get("scores") or {})
+    # #Raw model responses
+    # st.subheader("All Model Responses (raw)")
+    # for mname, resp in model_responses.items():
+    #     with st.expander(mname, expanded=False):
+    #         content = resp.get("content") if resp else None
+    #         error = resp.get("error") if resp else None
+    #         st.markdown("**Model output (raw):**")
+    #         st.code(content or "(no content)", language="text")
+    #         if error:
+    #             st.error(f"Model error: {error}")
+    #
+    #         eval_data = results.get("models", {}).get(mname)
+    #         if eval_data:
+    #             st.markdown("**Judge evaluation (raw):**")
+    #             st.code(eval_data.get("evaluation", ""), language="text")
+    #             st.markdown("**Parsed scores:**")
+    #             st.json(eval_data.get("scores") or {})
 
     st.balloons()
